@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Razid Mulai Latihan LKS Web Teknologi",
+    "content": "Razid mulai belajar dasar API dan JavaScript untuk persiapan lomba LKS bidang Web Teknologi."
+  },
+  {
+    "id": 2,
+    "title": "Belajar Fetch API",
+    "content": "Razid berhasil memahami cara mengambil data dari API dan menampilkannya ke halaman web."
+  },
+  {
+    "id": 3,
+    "title": "Membuat Tampilan Berita",
+    "content": "Razid membuat tampilan daftar berita menggunakan HTML dan JavaScript."
+  },
+  {
+    "id": 4,
+    "title": "Fitur Klik Detail",
+    "content": "Razid berhasil membuat fitur klik untuk membuka halaman detail berita."
+  },
+  {
+    "id": 5,
+    "title": "Latihan Search dan Filter",
+    "content": "Razid mulai memahami cara membuat fitur pencarian dengan JavaScript."
+  }
+]

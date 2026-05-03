@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<div id="detail"></div>
+
+<script>
+const id = new URLSearchParams(location.search).get("id");
+
+fetch("data.json")
+.then(res => res.json())
+.then(data => {
+
+  const d = data.find(p => p.id == id);
+
+  document.getElementById("detail").innerHTML = `
+    <h1>${d.title}</h1>
+    <p>${d.content}</p>
+  `;
+});
+</script>
+
+</body>
+</html>

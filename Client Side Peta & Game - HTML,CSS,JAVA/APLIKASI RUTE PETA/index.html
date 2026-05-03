@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKS Teknologi Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+    <!-- PETA -->
+    <img src="Indonesia_location_map.png" id="map">
+    <!-- GARIS -->
+<svg id="lineLayer"></svg>
+    <!-- PIN -->
+<div id="pinLayer"></div>
+<!-- PANEL KIRI -->
+<div id="routePanel" class="hidden">
+    <h1>Cari Rute</h1>
+    <input type="text" id="fromCity" placeholder="📍 Kota Asal">
+    <input type="text" id="toCity" placeholder="📍 Kota Tujuan">
+    <button id="searchBtn">Cari</button>
+<div id="sortBox">
+    <span>Urutkan</span>
+    <button id="sortFast" class="active">Tercepat</button>
+    <button id="sortCheap">Termurah</button>
+</div>
+
+<div id="routeResult"></div>
+</div>
+<!-- POPUP TAMBAH KOTA -->
+<div id="cityPopup" class="popup hidden">
+    <h3>Tambah Kota Baru</h3>
+    <input type="text" id="cityInput" placeholder="Nama Kota">
+<div class="btnRow">
+    <button id="saveCityBtn">Simpan</button>
+    <button id="closeCityBtn">Tutup</button>
+</div>
+
+</div>
+<!-- POPUP HUBUNGKAN -->
+<div id="connectPopup" class="popup hidden">
+    <h3>Hubungkan Rute</h3>
+    <input type="text" id="targetCity" placeholder="Kota Tujuan">
+    <input type="number" id="distanceInput" placeholder="Jarak (KM)">
+    <select id="transportMode">
+    <option value="Pesawat">Pesawat</option>
+    <option value="Kereta">Kereta</option>
+    Z<option value="Bus">Bus</option>
+</select>
+
+<div class="btnRow">
+<button id="saveConnectBtn">Hubungkan</button>
+<button id="closeConnectBtn">Tutup</button>
+</div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
